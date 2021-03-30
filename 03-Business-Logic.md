@@ -9,7 +9,7 @@ The shutdown-sequence is only started, if at least one player is fullfilling the
 2. The Player must stay in a specific region (Conscious decision)
 
 ## Action
-When the conditions are fullfilled, a sequence "shutdown" is started. You can customize the sequence in the plugin's config.yml. In the default configuration the sequence leads to a minecraft server shutdown.
+When the conditions are fullfilled, a sequence named "shutdown" is started. You can customize the sequence in the plugin's config.yml. In the default configuration the sequence leads to a minecraft server shutdown.
 
 ## Rollback (Cancel)
 You can cancel a runnig sequence in one of the following ways:
