@@ -16,7 +16,7 @@ Now you can see the result:
 * In the default sequence the time between invocation and shutdown is 60 seconds.
 * You can customize the sequence in the plugin's config.yml.
 * A player with the appropriate permission can cancel a running shutdown sequence.
-* A cancel triggers another sequence to notify the players abou the shutdown cancellation.
+* A cancel triggers another sequence to notify the players about the shutdown cancellation.
 * There can only be one shutdown-sequence running at the same time.
 * The flags of the region do not matter (e.g. passthrough).
 * The command is designed for use in a command block. You can use "/ragnarök toggle" to use the same command block for _start_ and _cancel_.
