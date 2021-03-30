@@ -21,3 +21,6 @@ Enable additional debug messages on the server console.
 
 ## /ragnarök debugdisable
 Disable the additional debug messages on the server console.
+
+## /ragnarök help
+Print a list of subcommands the player is authorized to use.
