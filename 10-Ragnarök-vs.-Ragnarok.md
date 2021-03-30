@@ -13,7 +13,7 @@ But on the other hand there are many cases where the "ö" is not a problem:
 * Mincecraft commands
 * permission system (tested with LuckPerms)
 
-In this cases we took the orginal name "Ragnarök".
+In this cases the orginal name "Ragnarök" was taken.
 
 You can find more information about Ragnarök on Wikipedia: [https://en.wikipedia.org/wiki/Ragnarök](https://en.wikipedia.org/wiki/Ragnar%C3%B6k)
 
