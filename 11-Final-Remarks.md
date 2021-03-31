@@ -16,4 +16,4 @@ This can be disabled in plugins/bstats/config.yml. Please see https://bStats.org
 For support please contact us at discord https://discord.gg/MBJjqUHQHR
 
 ## Homepage
-_comming soon_
+https://www.spigotmc.org/resources/ragnar%C3%B6k-shutdown.90733/
