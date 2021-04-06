@@ -21,4 +21,5 @@ Or you call the appropriate API-function.
 
 ## Notifications
 The notification of the players is part of the shutdown sequence. If the shutdown is cancelled, another sequence "cancel" is called to notify the players that the server-shutdown will not occure.
+There is a predefined permission "ragnarök.notify" so admins can get a special notification, e.g. containing the initator.
 
