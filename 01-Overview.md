@@ -8,9 +8,8 @@ If you have a planned servershutdown, you want to inform the players that the se
 For this you want to define a sequence of actions which are executed with predefined waits between them (e.g. broadcast a message, kick all players etc.).
 
 Now you can write your own sequence in the LibSequence-syntax and use the additional actions provided by this plugin:
-* Boradcast a message to all players (default action already included in LibSequence)
+* Broadcast a message to all players (default action already included in LibSequence)
 * Execute a minecraft command (default action already included in LibSequence)
-* Broadcast a title to all players (new)
 * Block new logins (new)
 * Kick all players (new)
 * Finally perform a server-shutdown (new)
