@@ -36,3 +36,7 @@ Can disable debug messages by calling "/ragnarök debugdisable" (default: op).
 
 ### ragnarök.command.*
 Contains all the command-permissions listed before.
+
+# Notify
+### ragnarök.notify
+The normal players get no information who has called Ragnarök. But this could be a relevant information for admins. So we defined a "ragnarök.notify" permission. You can use a "notify" action using this permission to sent a specific info to all admins containing this information as a placeholder.
