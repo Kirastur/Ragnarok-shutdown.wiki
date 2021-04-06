@@ -4,6 +4,8 @@ This plugin is primary build as a demo for our LibSequence plugin. You can have 
 * Defining sequences inside of your own plugin
 * Starting and stopping sequences
 * Defining additional actions
+* Using Placeholders
+* Use action authorization
 
 The LibSequence can be downloaded from: [https://www.spigotmc.org/resources/libsequence.90664/](https://www.spigotmc.org/resources/libsequence.90664/)
 
