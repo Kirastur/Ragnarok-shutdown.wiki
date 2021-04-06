@@ -1,14 +1,8 @@
 All configuration is done in the default config file `plugins/Ragnarok/config.yml`. There is no way to change the configuration at runtime except the sequence definition (which can be reloaded using "/ragnarök reload").
 
 # general
-### enable-api: true
+### enable-api: false
 If enabled, other Plugins can use the Ragnarök API.
-
-## actions-are-private: true
-Protect the following actions from beeing executed in other sequences not defined in the Ragnarök's config.yml
-* block-new-logins
-* kickall
-* shutdown
 
 # protection
 
