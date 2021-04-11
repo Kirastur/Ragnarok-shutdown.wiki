@@ -9,3 +9,4 @@
 * [[API]]
 * [[LibSequence]]
 * [[Ragnarök vs. Ragnarok]]
+* [[Final Remarks]]
