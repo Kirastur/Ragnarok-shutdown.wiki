@@ -7,3 +7,4 @@
 * [[Permissions]]
 * [[Configuration]]
 * [[API]]
+* [[LibSequence]]
