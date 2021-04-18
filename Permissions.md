@@ -26,12 +26,6 @@ Can abort a planned server shutdown ignoring authorization by calling "/ragnarö
 ### ragnarök.command.reload
 Can reload the sequences definitions from config by calling "/ragnarök reload" (default: op).
 
-### ragnarök.command.debugenable
-Can enable debug messages by calling "/ragnarök debugenable" (default: op).
-
-### ragnarök.command.debugdisable
-Can disable debug messages by calling "/ragnarök debugdisable" (default: op).
-
 # Permission summaries
 
 ### ragnarök.command.*
