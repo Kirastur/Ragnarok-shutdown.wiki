@@ -1,21 +1,20 @@
 All configuration is done in the default config file `plugins/Ragnarok/config.yml`. There is no way to change the configuration at runtime except the sequence definition (which can be reloaded using "/ragnarök reload").
 
 # general
-### enable-api: false
+### enableAPI: false
 If enabled, other Plugins can use the Ragnarök API.
 
-# protection
-
-## region: ragnarok
-The name of the WorldGuard region which should be used for authorization.
-
-## permission: ragnarök.acolyte
-The name of the permission (in the minecraft permission system) which should be used for authorization.
+### enableDebugOutput: false
+If enabled, the LibSequence Debug-Messages are printed out to the server console.
 
 # sequences
 ### shutdown
-This sequence is called to notify the players and initiate the server shutdown.
+This sequence is called to check the authorization and shutdown the server.
 
 ## cancel
-This sequence is called to notify the players that the shutdown is cancelled.
+This sequence is called to check the authorization and cancel a running shutdown-sequence.
+
+## abort
+This sequence cancels a running shutdown-sequence without checking the authorization.
+ 
 
