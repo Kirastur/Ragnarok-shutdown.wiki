@@ -16,11 +16,5 @@ Cancel the sequence "shutdown" and start another sequence "cancel". The conditio
 ## /ragnarök reload
 Reload the sequences from the plugin's config.yml.
 
-## /ragnarök debugenable
-Enable additional debug messages on the server console.
-
-## /ragnarök debugdisable
-Disable the additional debug messages on the server console.
-
 ## /ragnarök help
 Print a list of subcommands the player is authorized to use.
