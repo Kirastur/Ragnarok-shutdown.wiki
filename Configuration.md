@@ -11,10 +11,10 @@ If enabled, the LibSequence Debug-Messages are printed out to the server console
 ### shutdown
 This sequence is called to check the authorization and shutdown the server.
 
-## cancel
+### cancel
 This sequence is called to check the authorization and cancel a running shutdown-sequence.
 
-## abort
+### abort
 This sequence cancels a running shutdown-sequence without checking the authorization.
  
 
