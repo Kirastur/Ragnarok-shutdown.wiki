@@ -1,10 +1,13 @@
 All configuration is done in the default config file `plugins/Ragnarok/config.yml`. There is no way to change the configuration at runtime except the sequence definition (which can be reloaded using "/ragnarök reload").
 
 # general
-### enableAPI: false
-If enabled, other Plugins can use the Ragnarök API.
+### operationalMode: shared
+Defines the way Ragnarök uses the LibSequence. Possible Values are:
+* **none**: Don't initiate Ragnarök API
+* **shared**: Use the shared sequencer (the default instance of LibSequence)
+* **private**: Create new instance of LibSequenc exclusive for Ragnarök
 
-### enableDebugOutput: false
+### enableDebug: false
 If enabled, the LibSequence Debug-Messages are printed out to the server console.
 
 # sequences
